@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Muhammed Anees, QA Automation Engineer</title>
+  <meta name="claude:search" content="Personal portfolio of Muhammed Anees, a QA automation engineer. Shows experience, projects, skills, certifications and a contact form, with an interactive drawing of a cross-organisation data access test. Dark indigo website, also called an online resume or CV site.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Muhammed Anees is a QA Automation Engineer in Mangalore, India, with 5.5 years in manual, API and Playwright test automation for SaaS products. Available immediately.">
+  <meta property="og:title" content="Muhammed Anees, QA Automation Engineer">
+  <meta property="og:description" content="5.5 years testing SaaS products: manual, API and Playwright with TypeScript.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#17184f">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home">Muhammed Anees</a>
+      <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav id="siteNav" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Muhammed Anees</h1>
+          <p class="role">QA Automation Engineer</p>
+          <p class="intro">I test SaaS products from the screen down to the database, then automate the checks that matter with Playwright and TypeScript. 5.5 years of experience, available immediately.</p>
+          <div class="actions">
+            <a class="button solid" href="#projects">View my work</a>
+            <a class="button line" href="#contact">Contact me</a>
+          </div>
+          <p class="links">
+            <a href="https://github.com/ANEES9" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/muhammedanees77" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+        </div>
+
+        <!-- Interactive drawing of a real bug from the resume. script.js changes data-state. -->
+        <figure class="demo" id="demo" data-state="before">
+          <svg viewBox="0 0 560 330" role="img" aria-labelledby="demoTitle">
+            <title id="demoTitle">A request from organisation A tries to reach the data of organisation B</title>
+            <rect class="org org-a" x="0" y="0" width="236" height="330" rx="10"/>
+            <rect class="org org-b" x="324" y="0" width="236" height="330" rx="10"/>
+            <text class="org-name" x="24" y="42">Organisation A</text>
+            <text class="org-name" x="348" y="42">Organisation B</text>
+            <g class="cards">
+              <g><rect x="24" y="66" width="188" height="56" rx="6"/><circle cx="52" cy="94" r="13"/><path d="M78 87h92M78 102h58"/></g>
+              <g><rect x="24" y="136" width="188" height="56" rx="6"/><circle cx="52" cy="164" r="13"/><path d="M78 157h74M78 172h92"/></g>
+              <g><rect x="24" y="206" width="188" height="56" rx="6"/><circle cx="52" cy="234" r="13"/><path d="M78 227h100M78 242h46"/></g>
+              <g><rect x="348" y="66" width="188" height="56" rx="6"/><circle cx="376" cy="94" r="13"/><path d="M402 87h82M402 102h102"/></g>
+              <g class="target"><rect x="348" y="136" width="188" height="56" rx="6"/><circle cx="376" cy="164" r="13"/><path d="M402 157h100M402 172h64"/></g>
+              <g><rect x="348" y="206" width="188" height="56" rx="6"/><circle cx="376" cy="234" r="13"/><path d="M402 227h70M402 242h96"/></g>
+            </g>
+            <text class="small" x="24" y="298">Employee records</text>
+            <text class="small" x="348" y="298">Employee records</text>
+            <path class="route" d="M212 164H348"/>
+            <rect class="wall" x="272" y="0" width="16" height="330" rx="4"/>
+            <g class="token"><circle r="19"/><circle class="hole" cx="-6" r="5"/><path d="M-1 0H11M7 0V6M11 0V5"/></g>
+          </svg>
+          <figcaption>
+            <p class="result" id="demoResult" aria-live="polite">A user in A could read the employee data of B.</p>
+            <div class="switch" role="group" aria-label="Show the test before or after the fix">
+              <button type="button" data-set="before" aria-pressed="true">Before the fix</button>
+              <button type="button" data-set="after" aria-pressed="false">After the fix</button>
+            </div>
+            <p class="note">A drawing of a security bug I found. <a href="#projects">Read how</a></p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="wrap split reveal">
+        <h2>About me</h2>
+        <div>
+          <!-- To add a photo: save it as images/profile.jpg, then remove the comment marks around the next line.
+          <img class="photo" src="images/profile.jpg" alt="Muhammed Anees" width="160" height="160">
+          -->
+          <p class="lead">I'm a software QA engineer who has worked on cloud-based B2B and B2C products, including Google One and an ERP platform used by many organisations.</p>
+          <p>I cover the full testing life cycle: reading requirements, planning, manual testing, API and database checks, and UI automation. I use AI tools to draft test cases and scripts, and I validate the results before they go into the suite.</p>
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>Mangalore, India</dd></div>
+            <div><dt>Available</dt><dd>Immediately</dd></div>
+            <div><dt>Main tools</dt><dd>Playwright, TypeScript, Postman, SQL</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+
+        <article class="job reveal">
+          <div class="job-head">
+            <h3>QA Engineer</h3>
+            <p class="company">Innoscripta SE, Clusterix ERP</p>
+            <p>Mangalore, India</p>
+            <p><time datetime="2025-01">Jan 2025</time> to <time datetime="2026-12">Dec 2026</time></p>
+          </div>
+          <div class="job-body">
+            <p class="lead">Owned end-to-end manual testing for the HR, Calendar and My Profile modules, and turned regression scenarios into automated tests.</p>
+            <dl class="numbers">
+              <div><dt>Test cases created and maintained</dt><dd>500+</dd></div>
+              <div><dt>API endpoints tested</dt><dd>100+</dd></div>
+              <div><dt>Automated test scripts</dt><dd>150+</dd></div>
+            </dl>
+            <ul>
+              <li>Built tests with Playwright and TypeScript using page objects, fixtures, hooks and parallel execution.</li>
+              <li>Improved the existing framework with reusable components and test utilities.</li>
+              <li>Tested REST APIs in Postman and checked database records with SQL.</li>
+              <li>Tested role-based access, data isolation between organisations, browsers and languages.</li>
+              <li>Ran tagged API, UI, sanity, regression and end-to-end suites in Docker and GitLab CI/CD.</li>
+              <li>Investigated failures with Allure reports and the Playwright Trace Viewer.</li>
+              <li>Used Claude, Playwright CLI and Playwright MCP to design test cases, generate scripts and debug, validating the output before use.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-head">
+            <h3>Test Engineer</h3>
+            <p class="company">Virtusa, Google One</p>
+            <p>Bangalore, India</p>
+            <p><time datetime="2021-06">Jun 2021</time> to <time datetime="2025-01">Jan 2025</time></p>
+          </div>
+          <div class="job-body">
+            <p class="lead">Managed testing for new features from requirement analysis to defect closure.</p>
+            <dl class="numbers">
+              <div><dt>Languages and locales tested</dt><dd>8+</dd></div>
+            </dl>
+            <ul>
+              <li>Ran functional, regression and smoke testing for new and existing features.</li>
+              <li>Checked translations, multilingual content and regional formats.</li>
+              <li>Tested on Android and iOS devices and across browsers.</li>
+              <li>Tested accessibility with Narrator, VoiceOver, ChromeVox, Magnifier, axe DevTools and Lighthouse.</li>
+              <li>Tested APIs in Postman and checked page performance with Lighthouse and Chrome DevTools.</li>
+              <li>Tracked defects in Buganizer and supported the team's DRS, MBR and WSR reports.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2>Featured projects</h2>
+        <p class="section-note">This is company work, so the code isn't public.</p>
+
+        <article class="project main reveal">
+          <h3>Keeping one organisation's data away from another</h3>
+          <div class="story">
+            <div><h4>Problem</h4><p>In an ERP shared by many organisations, one organisation's token could access another organisation's data.</p></div>
+            <div><h4>What I did</h4><p>Found it through API security testing, reported it and verified the fix.</p></div>
+            <div><h4>Result</h4><p>The gap was closed, and cross-organisation access tests now check for it.</p></div>
+          </div>
+          <p class="tech">API security testing, access control, multi-tenant ERP</p>
+        </article>
+
+        <div class="pair">
+          <article class="project reveal">
+            <h3>Fixing tests that failed at random</h3>
+            <p>Tests kept failing on dynamic ERP elements. I traced the root causes, then replaced fragile locators and fixed waits with role-based locators, auto-waiting and custom assertions, which stabilised the suite.</p>
+            <p class="tech">Playwright, TypeScript</p>
+          </article>
+          <article class="project reveal">
+            <h3>Selenium automation framework</h3>
+            <p>Repeated manual regression took up the team's time. I built a data-driven framework with page objects to automate it.</p>
+            <p class="tech">Selenium, Java, TestNG</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <!-- Skill rows are built from the list in script.js -->
+        <dl class="skill-list reveal" id="skillList"></dl>
+        <noscript><p>Playwright, TypeScript, JavaScript, Selenium WebDriver, Java, Postman, SQL, Git, GitLab CI/CD, Docker, Jira, Testmo and Allure.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section class="certs" id="certifications">
+      <div class="wrap">
+        <h2>Certifications</h2>
+        <ul class="cert-list reveal">
+          <li>
+            <h3>AWS Certified Solutions Architect, Associate</h3>
+            <p>EC2, S3, IAM, VPC and secure, scalable system design.</p>
+            <p><a href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Verify with AWS</a> using code <br>c3f421fd72cd4493<wbr>b2f7f4be161b2e0a</p>
+            <p><time datetime="2024-06">Jun 2024</time>, valid until <time datetime="2027-06">Jun 2027</time></p>
+          </li>
+          <li>
+            <h3>ISTQB Certified Tester, Foundation Level</h3>
+            <p>Testing fundamentals, test design techniques and the defect life cycle.</p>
+            <p>Issued by the Indian Testing Board, certificate number ending 9363</p>
+            <time datetime="2021-10">Oct 2021</time>
+          </li>
+          <li>
+            <h3>Core Java, JSpiders Bangalore</h3>
+            <p>Object-oriented programming, collections, exceptions and strings.</p>
+            <time datetime="2020-11">Nov 2020</time>
+          </li>
+          <li>
+            <h3>Claude Code 101, Claude Academy</h3>
+            <p>Course completion. <a href="https://academy.claude.com/verify/f726b33a676a6917859b5c2f7784b26d" target="_blank" rel="noopener">View certificate</a></p>
+            <time datetime="2026-12">Dec 2026</time>
+          </li>
+          <li>
+            <h3>Claude 101, Claude Academy</h3>
+            <p>Course completion. <a href="https://academy.claude.com/badges/f3aebb7b-7550-4b06-a6cd-fb3f455e8372" target="_blank" rel="noopener">View certificate</a></p>
+            <time datetime="2026-12">Dec 2026</time>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="education" id="education">
+      <div class="wrap split reveal">
+        <h2>Education</h2>
+        <div>
+          <h3>Bachelor of Engineering, Mechanical Engineering</h3>
+          <p>PA College of Engineering (PACE), Mangalore</p>
+          <p>2020</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Hiring for QA?</h2>
+          <p class="lead">I'm available immediately. Send me the role and I'll reply by email.</p>
+          <p class="email"><a href="mailto:hasan.anees45@gmail.com">hasan.anees45@gmail.com</a></p>
+          <p class="email"><a href="tel:+919741818040">+91 97418 18040</a></p>
+          <button class="button line" id="copyEmail" type="button">Copy email address</button>
+          <p class="links">
+            <a href="https://www.linkedin.com/in/muhammedanees77" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/ANEES9" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="nameError"><p class="error" id="nameError"></p></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailError"><p class="error" id="emailError"></p></div>
+          <div class="field full"><label for="subject">Subject</label><input id="subject" name="subject" required aria-describedby="subjectError"><p class="error" id="subjectError"></p></div>
+          <div class="field full"><label for="message">Message</label><textarea id="message" name="message" rows="5" required aria-describedby="messageError"></textarea><p class="error" id="messageError"></p></div>
+          <div class="full">
+            <button class="button solid" type="submit">Open in email app</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+            <p class="note">This form opens your email app with the message filled in. Sending directly from the page needs a form service or backend.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="wrap foot">
+      <p>&copy; <span id="year">2026</span> Muhammed Anees</p>
+      <p>Built with HTML, CSS and JavaScript</p>
+    </div>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></a>
+  <script src="script.js"></script>
+</body>
+</html>
