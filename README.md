@@ -1,33 +1,64 @@
-# Hi, I'm Muhammed Anees
+# Portfolio website: Muhammed Anees
 
-**QA Automation Engineer** in Mangalore, India, with 5.5 years of experience testing SaaS products. Available immediately.
+Plain HTML, CSS and JavaScript. No build step and no paid services.
 
-I test from the screen down to the API and database, then automate the checks that matter with Playwright and TypeScript.
+## Files
 
-[Portfolio](https://anees9.github.io) | [LinkedIn](https://www.linkedin.com/in/muhammedanees77) | [hasan.anees45@gmail.com](mailto:hasan.anees45@gmail.com)
+- `index.html`: all the text and sections
+- `style.css`: colours, fonts and layout
+- `script.js`: menu, skills list, hero drawing and contact form
+- `fonts/`: two free fonts used by the site
 
-## What I've worked on
+Keep them in one folder with the same names.
 
-- **Clusterix ERP, Innoscripta SE:** 500+ test cases, 100+ API endpoints tested and 150+ automated scripts across the HR, Calendar and My Profile modules
-- **Google One, Virtusa:** functional, accessibility, mobile and localization testing across 8+ languages and locales
+## Run it on your computer
 
-## Skills
+Double-click `index.html`. In VS Code, you can also install the Live Server
+extension, right-click `index.html` and choose "Open with Live Server".
 
-| Area | Tools |
-| --- | --- |
-| Automation | Playwright, TypeScript, JavaScript, Selenium, Java |
-| API and database | Postman, REST APIs, SQL |
-| CI/CD | Git, GitLab CI/CD, Docker, Docker Compose |
-| Accessibility and performance | axe DevTools, Lighthouse, ChromeVox, VoiceOver |
-| Reporting and tracking | Allure, Testmo, Jira |
-| AI-assisted testing | Claude, Playwright MCP |
+## Edit the content
 
-## Certifications
+- Text: change it in `index.html`. Each section has a comment above it.
+- Skills: change the list at the top of `script.js`.
+- Colours: change the values under "Colours" in `style.css`.
 
-- AWS Certified Solutions Architect, Associate (2024)
-- ISTQB Certified Tester, Foundation Level (2021)
-- [Claude 101, Claude Academy](https://academy.claude.com/badges/f3aebb7b-7550-4b06-a6cd-fb3f455e8372) (2026)
+## Add a profile photo
 
-## Learning now
+1. Create a folder called `images` and save a square photo as `images/profile.jpg`.
+2. In `index.html`, find "To add a photo".
+3. Remove the comment marks around the `<img>` line.
 
-Agent Skills and building AI agents for testing.
+## Put it online with GitHub Pages
+
+1. On GitHub, create a public repository named `anees9.github.io`.
+2. Choose "Add file", then "Upload files". Upload everything in this folder,
+   including `fonts`.
+3. Open Settings, then Pages. Choose the `main` branch and save.
+4. After a few minutes, open https://anees9.github.io
+
+## Or use Netlify
+
+1. Sign in at https://app.netlify.com/drop
+2. Drag this folder onto the page. Netlify gives you a link.
+
+## Make the contact form send messages by itself
+
+The form opens the visitor's email app. To receive messages directly:
+
+1. Create a free form at https://formspree.io and copy its address.
+2. In `script.js`, replace the `location.href = ...` line with:
+
+```js
+fetch('https://formspree.io/f/YOUR_ID', {
+  method: 'POST',
+  headers: { Accept: 'application/json' },
+  body: new FormData(form)
+}).then(res => {
+  formStatus.textContent = res.ok ? 'Message sent.' : `Not sent. Please write to ${myEmail}.`
+}).catch(() => {
+  formStatus.textContent = `Not sent. Please write to ${myEmail}.`
+})
+```
+
+3. Remove the `formStatus.textContent` line below it. Change the button text and
+   the note under the form in `index.html`.
